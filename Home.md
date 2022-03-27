@@ -11,3 +11,6 @@ Welcome to the **brewbox** wiki!
 * Home care
 * Cosmetics
 * Books
+* Women &  Men accessories
+* Car accessories
+* bike accessories
